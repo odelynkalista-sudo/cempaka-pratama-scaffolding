@@ -5,6 +5,8 @@ Dibangun ulang dari nol supaya tampil lebih kokoh, terpercaya, dan profesional, 
 
 > *Company profile redesign for a scaffolding rental business in Jakarta. Hand-coded HTML, CSS and vanilla JavaScript — responsive, accessible and motion-rich, with no framework or build step.*
 
+**🔗 Live demo: [odelynkalista-sudo.github.io/cempaka-pratama-scaffolding](https://odelynkalista-sudo.github.io/cempaka-pratama-scaffolding/)**
+
 ![Tampilan desktop](docs/screenshots/desktop-hero.jpg)
 
 <p>
